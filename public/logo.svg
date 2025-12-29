@@ -1,0 +1,17 @@
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="77" viewBox="0 0 80 80" role="img" aria-label="BA logo round">
+  <text x="49%" 
+        y="52%" 
+        text-anchor="middle" 
+        dominant-baseline="middle"
+        font-family="Segoe UI, Roboto, Arial, sans-serif" 
+        font-weight="700" 
+        font-size="56" 
+        fill="#d71414e3"
+        stroke="#000000ff" 
+        stroke-width="3"
+        paint-order="stroke">
+    BA
+  </text>
+</svg>
