@@ -2,7 +2,7 @@ import { useColor } from "../context/ColorContext";
 import { useHoverLight } from "../hooks/useHoverLight";
 import { useHoverDark } from "../hooks/useHoverDark";
 
-const ProjectCard = ({ title, description, image, tech }) => {
+const ProjectCard = ({ title, description, image, tech, demo, code }) => {
   const { color, textColor } = useColor();
   const darkHover = useHoverDark(color, 55);
   const lightHover = useHoverLight(color);
@@ -32,7 +32,8 @@ const ProjectCard = ({ title, description, image, tech }) => {
               color: textColor,
             }}
             className="flex-1 text-center px-4 py-2 rounded-lg font-medium transition duration-300"
-            href="#"
+            target="_blank"
+            href={demo}
           >
             View Demo
           </a>
@@ -44,7 +45,8 @@ const ProjectCard = ({ title, description, image, tech }) => {
               color: "black",
             }}
             className="flex-1 text-center px-4 py-2 border-2 rounded-lg font-medium transition duration-300"
-            href="#"
+            target="_blank"
+            href={code}
           >
             Code
           </a>
